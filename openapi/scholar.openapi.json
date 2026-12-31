@@ -1,0 +1,93 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Academic Papers, DOI Citations, arXiv & Open Library ISBN API",
+    "version": "1.0.0",
+    "description": "Production Cloudflare Edge API on RapidAPI Hub ($2.99/mo PRO, free tier included). Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/academic-papers-doi-citations-arxiv-search-api"
+  },
+  "servers": [
+    {
+      "url": "https://academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "RapidAPIKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-key"
+      },
+      "RapidAPIHost": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-host"
+      }
+    }
+  },
+  "security": [
+    {
+      "RapidAPIKey": [],
+      "RapidAPIHost": []
+    }
+  ],
+  "paths": {
+    "/v1/doi": {
+      "get": {
+        "operationId": "lookup_doi",
+        "summary": "CrossRef DOI scholarly metadata, citations & APA formatting",
+        "parameters": [
+          {
+            "name": "doi",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "10.1038/nature12373"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/isbn": {
+      "get": {
+        "operationId": "lookup_isbn",
+        "summary": "Open Library ISBN book metadata, authors & cover lookup",
+        "parameters": [
+          {
+            "name": "isbn",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "9780140328721"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

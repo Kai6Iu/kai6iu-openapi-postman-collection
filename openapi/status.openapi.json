@@ -1,0 +1,73 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AI & Cloud Vendor Live Status & SLA Pulse API",
+    "version": "1.0.0",
+    "description": "Production Cloudflare Edge API on RapidAPI Hub ($4.99/mo PRO, free tier included). Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/ai-cloud-vendor-live-status-sla-pulse"
+  },
+  "servers": [
+    {
+      "url": "https://ai-cloud-vendor-live-status-sla-pulse.p.rapidapi.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "RapidAPIKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-key"
+      },
+      "RapidAPIHost": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-host"
+      }
+    }
+  },
+  "security": [
+    {
+      "RapidAPIKey": [],
+      "RapidAPIHost": []
+    }
+  ],
+  "paths": {
+    "/v1/status": {
+      "get": {
+        "operationId": "check_vendor_status",
+        "summary": "Live status & incidents for 21 AI/Cloud vendors (OpenAI, Anthropic, Stripe, GitHub, Cloudflare)",
+        "parameters": [
+          {
+            "name": "vendors",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "openai,anthropic,github,cloudflare"
+            }
+          },
+          {
+            "name": "sla",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "false"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

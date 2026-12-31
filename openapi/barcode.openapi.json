@@ -1,0 +1,102 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Global Barcode/UPC Nutrition & US OpenFDA Recalls API",
+    "version": "1.0.0",
+    "description": "Production Cloudflare Edge API on RapidAPI Hub ($3.99/mo PRO, free tier included). Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-barcode-upc-ean-product-nutrition-lookup-api"
+  },
+  "servers": [
+    {
+      "url": "https://global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "RapidAPIKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-key"
+      },
+      "RapidAPIHost": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-host"
+      }
+    }
+  },
+  "security": [
+    {
+      "RapidAPIKey": [],
+      "RapidAPIHost": []
+    }
+  ],
+  "paths": {
+    "/v1/lookup": {
+      "get": {
+        "operationId": "lookup_barcode",
+        "summary": "Validate EAN/UPC barcode & lookup product nutrition, allergens & Nutri-Score",
+        "parameters": [
+          {
+            "name": "code",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "3017620422003"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/fda-recalls": {
+      "get": {
+        "operationId": "search_fda_recalls",
+        "summary": "Live US OpenFDA food & drug safety recalls",
+        "parameters": [
+          {
+            "name": "type",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "food"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "10"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

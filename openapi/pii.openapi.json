@@ -1,0 +1,131 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "LLM PII Redactor, Secret Scanner, E.164 Phone & VAT API",
+    "version": "1.0.0",
+    "description": "Production Cloudflare Edge API on RapidAPI Hub ($2.99/mo PRO, free tier included). Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/llm-pii-redactor-secret-scanner-nlp-readability-api"
+  },
+  "servers": [
+    {
+      "url": "https://llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "RapidAPIKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-key"
+      },
+      "RapidAPIHost": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-host"
+      }
+    }
+  },
+  "security": [
+    {
+      "RapidAPIKey": [],
+      "RapidAPIHost": []
+    }
+  ],
+  "paths": {
+    "/v1/redact": {
+      "get": {
+        "operationId": "redact_pii_secrets",
+        "summary": "Redact emails, phones, SSNs, credit cards & API secrets before LLM prompts",
+        "parameters": [
+          {
+            "name": "text",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "Contact alice@acme.com with key sk-test1234567890abcdef"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/phone": {
+      "get": {
+        "operationId": "validate_phone_e164",
+        "summary": "Parse & validate E.164 international phone numbers across 49 countries",
+        "parameters": [
+          {
+            "name": "number",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "+442079460958"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/vat": {
+      "get": {
+        "operationId": "calculate_global_vat",
+        "summary": "Calculate 2026-2027 standard & reduced VAT/GST rates by ISO country code",
+        "parameters": [
+          {
+            "name": "country",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "DE"
+            }
+          },
+          {
+            "name": "amount",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "100"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

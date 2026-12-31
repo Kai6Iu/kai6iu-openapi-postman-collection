@@ -1,0 +1,992 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_source": "kai6iu-api-factory",
+  "resources": [
+    {
+      "_id": "wrk_kai6iu",
+      "_type": "workspace",
+      "name": "Kai6Iu 20 B2B & AI APIs",
+      "scope": "collection"
+    },
+    {
+      "_id": "env_kai6iu",
+      "_type": "environment",
+      "parentId": "wrk_kai6iu",
+      "name": "Base Environment",
+      "data": {
+        "RAPIDAPI_KEY": "YOUR_RAPIDAPI_KEY_HERE"
+      }
+    },
+    {
+      "_id": "fld_tariff",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Global Landed Cost & HS Tariff API ($4.99/mo)"
+    },
+    {
+      "_id": "req_tariff_calculate_landed_cost",
+      "_type": "request",
+      "parentId": "fld_tariff",
+      "name": "calculate_landed_cost",
+      "method": "GET",
+      "url": "https://global-landed-cost-hs-tariff-api.p.rapidapi.com/v1/calculate",
+      "parameters": [
+        {
+          "name": "hsCode",
+          "value": "8518.21"
+        },
+        {
+          "name": "origin",
+          "value": "CN"
+        },
+        {
+          "name": "destination",
+          "value": "US"
+        },
+        {
+          "name": "quantity",
+          "value": "100"
+        },
+        {
+          "name": "fobUnitUsd",
+          "value": "14.5"
+        },
+        {
+          "name": "retailUnitUsd",
+          "value": "39"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "global-landed-cost-hs-tariff-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Calculate 2026-2027 cross-border customs duty, VAT/GST, Section 301 & DDP margin"
+    },
+    {
+      "_id": "fld_status",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "AI & Cloud Vendor Live Status & SLA Pulse API ($4.99/mo)"
+    },
+    {
+      "_id": "req_status_check_vendor_status",
+      "_type": "request",
+      "parentId": "fld_status",
+      "name": "check_vendor_status",
+      "method": "GET",
+      "url": "https://ai-cloud-vendor-live-status-sla-pulse.p.rapidapi.com/v1/status",
+      "parameters": [
+        {
+          "name": "vendors",
+          "value": "openai,anthropic,github,cloudflare"
+        },
+        {
+          "name": "sla",
+          "value": "false"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "ai-cloud-vendor-live-status-sla-pulse.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Live status & incidents for 21 AI/Cloud vendors (OpenAI, Anthropic, Stripe, GitHub, Cloudflare)"
+    },
+    {
+      "_id": "fld_email",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Email Validator, Disposable & Live MX/SPF/DMARC API ($3.99/mo)"
+    },
+    {
+      "_id": "req_email_verify_email",
+      "_type": "request",
+      "parentId": "fld_email",
+      "name": "verify_email",
+      "method": "GET",
+      "url": "https://email-validator-disposable-live-mx-spf-dmarc.p.rapidapi.com/v1/verify",
+      "parameters": [
+        {
+          "name": "email",
+          "value": "hello@github.com"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "email-validator-disposable-live-mx-spf-dmarc.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Validate syntax, detect 120+ disposable domains & check live MX/SPF/DMARC DNS records"
+    },
+    {
+      "_id": "fld_meta",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Website Metadata, OpenGraph, Tech Stack & llms.txt API ($3.99/mo)"
+    },
+    {
+      "_id": "req_meta_extract_website_metadata",
+      "_type": "request",
+      "parentId": "fld_meta",
+      "name": "extract_website_metadata",
+      "method": "GET",
+      "url": "https://website-metadata-opengraph-tech-stack-llms-txt.p.rapidapi.com/v1/extract",
+      "parameters": [
+        {
+          "name": "url",
+          "value": "https://github.com"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "website-metadata-opengraph-tech-stack-llms-txt.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Extract OpenGraph, JSON-LD, tech stack, social profiles & llms.txt"
+    },
+    {
+      "_id": "fld_fincheck",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Live ECB Currency Converter, IBAN & Tax ID Validator API ($3.99/mo)"
+    },
+    {
+      "_id": "req_fincheck_convert_ecb_currency",
+      "_type": "request",
+      "parentId": "fld_fincheck",
+      "name": "convert_ecb_currency",
+      "method": "GET",
+      "url": "https://live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com/v1/convert",
+      "parameters": [
+        {
+          "name": "from",
+          "value": "USD"
+        },
+        {
+          "name": "to",
+          "value": "JPY"
+        },
+        {
+          "name": "amount",
+          "value": "100"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Live & historical European Central Bank FX conversion"
+    },
+    {
+      "_id": "req_fincheck_validate_iban",
+      "_type": "request",
+      "parentId": "fld_fincheck",
+      "name": "validate_iban",
+      "method": "GET",
+      "url": "https://live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com/v1/iban",
+      "parameters": [
+        {
+          "name": "iban",
+          "value": "DE89370400440532013000"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Validate ISO 13616 IBAN MOD-97 checksum across 70+ countries"
+    },
+    {
+      "_id": "req_fincheck_validate_tax_id",
+      "_type": "request",
+      "parentId": "fld_fincheck",
+      "name": "validate_tax_id",
+      "method": "GET",
+      "url": "https://live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com/v1/tax-id",
+      "parameters": [
+        {
+          "name": "id",
+          "value": "T1234567890123"
+        },
+        {
+          "name": "type",
+          "value": "JP_INVOICE"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Validate EU VAT, UK, JP T-Number & US tax IDs"
+    },
+    {
+      "_id": "fld_markdown",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "URL to Clean Markdown & AI Article Extractor API ($2.99/mo)"
+    },
+    {
+      "_id": "req_markdown_url_to_markdown",
+      "_type": "request",
+      "parentId": "fld_markdown",
+      "name": "url_to_markdown",
+      "method": "GET",
+      "url": "https://url-to-clean-markdown-ai-article-extractor-api.p.rapidapi.com/v1/extract",
+      "parameters": [
+        {
+          "name": "url",
+          "value": "https://example.com"
+        },
+        {
+          "name": "maxChars",
+          "value": "20000"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "url-to-clean-markdown-ai-article-extractor-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Convert any web page into clean token-counted Markdown for LLM RAG"
+    },
+    {
+      "_id": "fld_domain",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Domain WHOIS/RDAP, Live DNS & Email Security Audit API ($2.99/mo)"
+    },
+    {
+      "_id": "req_domain_lookup_domain_rdap",
+      "_type": "request",
+      "parentId": "fld_domain",
+      "name": "lookup_domain_rdap",
+      "method": "GET",
+      "url": "https://domain-whois-rdap-live-dns-email-security-audit.p.rapidapi.com/v1/lookup",
+      "parameters": [
+        {
+          "name": "domain",
+          "value": "github.com"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "domain-whois-rdap-live-dns-email-security-audit.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Live IANA RDAP WHOIS, registrar, domain age, expiry & DNS security grade"
+    },
+    {
+      "_id": "fld_holidays",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Global Public Holidays & Business Days Calculator API ($2.99/mo)"
+    },
+    {
+      "_id": "req_holidays_get_public_holidays",
+      "_type": "request",
+      "parentId": "fld_holidays",
+      "name": "get_public_holidays",
+      "method": "GET",
+      "url": "https://global-public-holidays-business-days-calculator.p.rapidapi.com/v1/holidays",
+      "parameters": [
+        {
+          "name": "country",
+          "value": "US"
+        },
+        {
+          "name": "year",
+          "value": "2026"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "global-public-holidays-business-days-calculator.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Official national public holidays for 115+ countries"
+    },
+    {
+      "_id": "req_holidays_add_business_days",
+      "_type": "request",
+      "parentId": "fld_holidays",
+      "name": "add_business_days",
+      "method": "GET",
+      "url": "https://global-public-holidays-business-days-calculator.p.rapidapi.com/v1/add-business-days",
+      "parameters": [
+        {
+          "name": "country",
+          "value": "US"
+        },
+        {
+          "name": "start",
+          "value": "2026-12-23"
+        },
+        {
+          "name": "days",
+          "value": "5"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "global-public-holidays-business-days-calculator.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Add N business days skipping weekends and official national holidays"
+    },
+    {
+      "_id": "fld_seo",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "On-Page SEO Audit, Sitemap & AI Bot Checker API ($3.99/mo)"
+    },
+    {
+      "_id": "req_seo_audit_onpage_seo",
+      "_type": "request",
+      "parentId": "fld_seo",
+      "name": "audit_onpage_seo",
+      "method": "GET",
+      "url": "https://on-page-seo-audit-sitemap-xml-parser-ai-bot-checker.p.rapidapi.com/v1/audit",
+      "parameters": [
+        {
+          "name": "url",
+          "value": "https://example.com"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "on-page-seo-audit-sitemap-xml-parser-ai-bot-checker.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "0-100 on-page SEO audit, headers, sitemap & GPTBot/ClaudeBot policy check"
+    },
+    {
+      "_id": "fld_secpkg",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Open-Source Package CVE Vulnerability & License Audit API ($3.99/mo)"
+    },
+    {
+      "_id": "req_secpkg_audit_package_cve",
+      "_type": "request",
+      "parentId": "fld_secpkg",
+      "name": "audit_package_cve",
+      "method": "GET",
+      "url": "https://open-source-package-cve-vulnerability-license-eol.p.rapidapi.com/v1/audit",
+      "parameters": [
+        {
+          "name": "ecosystem",
+          "value": "npm"
+        },
+        {
+          "name": "name",
+          "value": "lodash"
+        },
+        {
+          "name": "version",
+          "value": "4.17.20"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "open-source-package-cve-vulnerability-license-eol.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Google OSV CVE vulnerability & SPDX license audit for npm/PyPI/Cargo/Go/Maven"
+    },
+    {
+      "_id": "fld_ipua",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Live IP Geolocation, ASN, Abuse & AI Bot User-Agent API ($2.99/mo)"
+    },
+    {
+      "_id": "req_ipua_lookup_ip_asn",
+      "_type": "request",
+      "parentId": "fld_ipua",
+      "name": "lookup_ip_asn",
+      "method": "GET",
+      "url": "https://live-ip-geolocation-asn-abuse-ai-bot-user-agent.p.rapidapi.com/v1/ip",
+      "parameters": [
+        {
+          "name": "ip",
+          "value": "1.1.1.1"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "live-ip-geolocation-asn-abuse-ai-bot-user-agent.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "RIPE NCC IP geolocation, ASN, cloud/datacenter flag & abuse contacts"
+    },
+    {
+      "_id": "fld_sec",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "US SEC EDGAR Company Filings, CIK & XBRL Financials API ($4.99/mo)"
+    },
+    {
+      "_id": "req_sec_get_sec_financials",
+      "_type": "request",
+      "parentId": "fld_sec",
+      "name": "get_sec_financials",
+      "method": "GET",
+      "url": "https://us-sec-edgar-company-filings-cik-xbrl-financials.p.rapidapi.com/v1/financials",
+      "parameters": [
+        {
+          "name": "ticker",
+          "value": "AAPL"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "us-sec-edgar-company-filings-cik-xbrl-financials.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Official US SEC EDGAR XBRL Revenue, Net Income, EPS, Assets & Cash"
+    },
+    {
+      "_id": "req_sec_get_sec_filings",
+      "_type": "request",
+      "parentId": "fld_sec",
+      "name": "get_sec_filings",
+      "method": "GET",
+      "url": "https://us-sec-edgar-company-filings-cik-xbrl-financials.p.rapidapi.com/v1/company",
+      "parameters": [
+        {
+          "name": "ticker",
+          "value": "NVDA"
+        },
+        {
+          "name": "forms",
+          "value": "10-K,10-Q,8-K"
+        },
+        {
+          "name": "limit",
+          "value": "10"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "us-sec-edgar-company-filings-cik-xbrl-financials.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Recent SEC EDGAR 10-K, 10-Q & 8-K filings by ticker"
+    },
+    {
+      "_id": "fld_crypto",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Real-Time Crypto Ticker, Arbitrage Spread & OHLC API ($3.99/mo)"
+    },
+    {
+      "_id": "req_crypto_get_crypto_arbitrage",
+      "_type": "request",
+      "parentId": "fld_crypto",
+      "name": "get_crypto_arbitrage",
+      "method": "GET",
+      "url": "https://real-time-crypto-ticker-arbitrage-spread-ohlc.p.rapidapi.com/v1/ticker",
+      "parameters": [
+        {
+          "name": "symbol",
+          "value": "BTC"
+        },
+        {
+          "name": "quote",
+          "value": "USD"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "real-time-crypto-ticker-arbitrage-spread-ohlc.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Multi-exchange spot prices (Kraken/Coinbase/Bitstamp) & gross arbitrage spread"
+    },
+    {
+      "_id": "fld_jobs",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Global Remote Tech Jobs Aggregator & Search API ($3.99/mo)"
+    },
+    {
+      "_id": "req_jobs_search_remote_jobs",
+      "_type": "request",
+      "parentId": "fld_jobs",
+      "name": "search_remote_jobs",
+      "method": "GET",
+      "url": "https://global-remote-tech-jobs-aggregator-search-api.p.rapidapi.com/v1/search",
+      "parameters": [
+        {
+          "name": "q",
+          "value": "engineer"
+        },
+        {
+          "name": "limit",
+          "value": "10"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "global-remote-tech-jobs-aggregator-search-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Live deduplicated remote engineering/AI/DevOps jobs from Remotive & Jobicy"
+    },
+    {
+      "_id": "fld_weather",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Global Weather, AQI, USGS Earthquakes & NASA Hazards API ($2.99/mo)"
+    },
+    {
+      "_id": "req_weather_get_weather_aqi",
+      "_type": "request",
+      "parentId": "fld_weather",
+      "name": "get_weather_aqi",
+      "method": "GET",
+      "url": "https://global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com/v1/forecast",
+      "parameters": [
+        {
+          "name": "city",
+          "value": "Tokyo"
+        },
+        {
+          "name": "days",
+          "value": "5"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "14-day city weather forecast, US/EU AQI, PM2.5 & UV index"
+    },
+    {
+      "_id": "req_weather_get_usgs_earthquakes",
+      "_type": "request",
+      "parentId": "fld_weather",
+      "name": "get_usgs_earthquakes",
+      "method": "GET",
+      "url": "https://global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com/v1/earthquakes",
+      "parameters": [
+        {
+          "name": "minMagnitude",
+          "value": "4.5"
+        },
+        {
+          "name": "limit",
+          "value": "15"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Live USGS global earthquake feed filtered by magnitude"
+    },
+    {
+      "_id": "req_weather_get_nasa_hazards",
+      "_type": "request",
+      "parentId": "fld_weather",
+      "name": "get_nasa_hazards",
+      "method": "GET",
+      "url": "https://global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com/v1/hazards",
+      "parameters": [
+        {
+          "name": "limit",
+          "value": "10"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Live NASA EONET natural hazards (wildfires, storms, volcanoes)"
+    },
+    {
+      "_id": "fld_rss",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Universal RSS, Atom & Podcast Feed to Clean JSON API ($2.99/mo)"
+    },
+    {
+      "_id": "req_rss_parse_rss_feed",
+      "_type": "request",
+      "parentId": "fld_rss",
+      "name": "parse_rss_feed",
+      "method": "GET",
+      "url": "https://universal-rss-atom-podcast-feed-to-clean-json-api.p.rapidapi.com/v1/parse",
+      "parameters": [
+        {
+          "name": "url",
+          "value": "https://hnrss.org/frontpage"
+        },
+        {
+          "name": "limit",
+          "value": "10"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "universal-rss-atom-podcast-feed-to-clean-json-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Parse RSS 2.0, Atom & Podcast XML into clean JSON"
+    },
+    {
+      "_id": "fld_geo",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Global Postal/ZIP Code, City Geocoding & Distance API ($2.99/mo)"
+    },
+    {
+      "_id": "req_geo_lookup_postal_code",
+      "_type": "request",
+      "parentId": "fld_geo",
+      "name": "lookup_postal_code",
+      "method": "GET",
+      "url": "https://global-postal-zip-code-city-geocoding-distance-api.p.rapidapi.com/v1/postal",
+      "parameters": [
+        {
+          "name": "country",
+          "value": "US"
+        },
+        {
+          "name": "code",
+          "value": "10001"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "global-postal-zip-code-city-geocoding-distance-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Lookup city, state & coordinates across 60+ countries by postal/ZIP code"
+    },
+    {
+      "_id": "fld_barcode",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Global Barcode/UPC Nutrition & US OpenFDA Recalls API ($3.99/mo)"
+    },
+    {
+      "_id": "req_barcode_lookup_barcode",
+      "_type": "request",
+      "parentId": "fld_barcode",
+      "name": "lookup_barcode",
+      "method": "GET",
+      "url": "https://global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com/v1/lookup",
+      "parameters": [
+        {
+          "name": "code",
+          "value": "3017620422003"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Validate EAN/UPC barcode & lookup product nutrition, allergens & Nutri-Score"
+    },
+    {
+      "_id": "req_barcode_search_fda_recalls",
+      "_type": "request",
+      "parentId": "fld_barcode",
+      "name": "search_fda_recalls",
+      "method": "GET",
+      "url": "https://global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com/v1/fda-recalls",
+      "parameters": [
+        {
+          "name": "type",
+          "value": "food"
+        },
+        {
+          "name": "limit",
+          "value": "10"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Live US OpenFDA food & drug safety recalls"
+    },
+    {
+      "_id": "fld_scholar",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "Academic Papers, DOI Citations, arXiv & Open Library ISBN API ($2.99/mo)"
+    },
+    {
+      "_id": "req_scholar_lookup_doi",
+      "_type": "request",
+      "parentId": "fld_scholar",
+      "name": "lookup_doi",
+      "method": "GET",
+      "url": "https://academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com/v1/doi",
+      "parameters": [
+        {
+          "name": "doi",
+          "value": "10.1038/nature12373"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "CrossRef DOI scholarly metadata, citations & APA formatting"
+    },
+    {
+      "_id": "req_scholar_lookup_isbn",
+      "_type": "request",
+      "parentId": "fld_scholar",
+      "name": "lookup_isbn",
+      "method": "GET",
+      "url": "https://academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com/v1/isbn",
+      "parameters": [
+        {
+          "name": "isbn",
+          "value": "9780140328721"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Open Library ISBN book metadata, authors & cover lookup"
+    },
+    {
+      "_id": "fld_pii",
+      "_type": "request_group",
+      "parentId": "wrk_kai6iu",
+      "name": "LLM PII Redactor, Secret Scanner, E.164 Phone & VAT API ($2.99/mo)"
+    },
+    {
+      "_id": "req_pii_redact_pii_secrets",
+      "_type": "request",
+      "parentId": "fld_pii",
+      "name": "redact_pii_secrets",
+      "method": "GET",
+      "url": "https://llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com/v1/redact",
+      "parameters": [
+        {
+          "name": "text",
+          "value": "Contact alice@acme.com with key sk-test1234567890abcdef"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Redact emails, phones, SSNs, credit cards & API secrets before LLM prompts"
+    },
+    {
+      "_id": "req_pii_validate_phone_e164",
+      "_type": "request",
+      "parentId": "fld_pii",
+      "name": "validate_phone_e164",
+      "method": "GET",
+      "url": "https://llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com/v1/phone",
+      "parameters": [
+        {
+          "name": "number",
+          "value": "+442079460958"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Parse & validate E.164 international phone numbers across 49 countries"
+    },
+    {
+      "_id": "req_pii_calculate_global_vat",
+      "_type": "request",
+      "parentId": "fld_pii",
+      "name": "calculate_global_vat",
+      "method": "GET",
+      "url": "https://llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com/v1/vat",
+      "parameters": [
+        {
+          "name": "country",
+          "value": "DE"
+        },
+        {
+          "name": "amount",
+          "value": "100"
+        }
+      ],
+      "headers": [
+        {
+          "name": "x-rapidapi-host",
+          "value": "llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com"
+        },
+        {
+          "name": "x-rapidapi-key",
+          "value": "{{ _.RAPIDAPI_KEY }}"
+        }
+      ],
+      "description": "Calculate 2026-2027 standard & reduced VAT/GST rates by ISO country code"
+    }
+  ]
+}

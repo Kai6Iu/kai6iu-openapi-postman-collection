@@ -1,0 +1,109 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Global Landed Cost & HS Tariff API",
+    "version": "1.0.0",
+    "description": "Production Cloudflare Edge API on RapidAPI Hub ($4.99/mo PRO, free tier included). Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api"
+  },
+  "servers": [
+    {
+      "url": "https://global-landed-cost-hs-tariff-api.p.rapidapi.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "RapidAPIKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-key"
+      },
+      "RapidAPIHost": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-host"
+      }
+    }
+  },
+  "security": [
+    {
+      "RapidAPIKey": [],
+      "RapidAPIHost": []
+    }
+  ],
+  "paths": {
+    "/v1/calculate": {
+      "get": {
+        "operationId": "calculate_landed_cost",
+        "summary": "Calculate 2026-2027 cross-border customs duty, VAT/GST, Section 301 & DDP margin",
+        "parameters": [
+          {
+            "name": "hsCode",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "8518.21"
+            }
+          },
+          {
+            "name": "origin",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "CN"
+            }
+          },
+          {
+            "name": "destination",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "US"
+            }
+          },
+          {
+            "name": "quantity",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "100"
+            }
+          },
+          {
+            "name": "fobUnitUsd",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "14.5"
+            }
+          },
+          {
+            "name": "retailUnitUsd",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "example": "39"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured JSON response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

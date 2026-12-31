@@ -1,0 +1,1406 @@
+{
+  "info": {
+    "name": "Kai6Iu 20-in-1 B2B & AI Agent Edge APIs (RapidAPI)",
+    "description": "One-click Postman v2.1 collection covering all 20 production Kai6Iu APIs (30 endpoints) on RapidAPI Hub ($2.99-$4.99/mo PRO, free tier included). Set the collection variable RAPIDAPI_KEY and click Send.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "RAPIDAPI_KEY",
+      "value": "YOUR_RAPIDAPI_KEY_HERE",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Global Landed Cost & HS Tariff API ($4.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api",
+      "item": [
+        {
+          "name": "calculate_landed_cost",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "global-landed-cost-hs-tariff-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://global-landed-cost-hs-tariff-api.p.rapidapi.com/v1/calculate?hsCode=8518.21&origin=CN&destination=US&quantity=100&fobUnitUsd=14.5&retailUnitUsd=39",
+              "protocol": "https",
+              "host": [
+                "global-landed-cost-hs-tariff-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "calculate"
+              ],
+              "query": [
+                {
+                  "key": "hsCode",
+                  "value": "8518.21"
+                },
+                {
+                  "key": "origin",
+                  "value": "CN"
+                },
+                {
+                  "key": "destination",
+                  "value": "US"
+                },
+                {
+                  "key": "quantity",
+                  "value": "100"
+                },
+                {
+                  "key": "fobUnitUsd",
+                  "value": "14.5"
+                },
+                {
+                  "key": "retailUnitUsd",
+                  "value": "39"
+                }
+              ]
+            },
+            "description": "Calculate 2026-2027 cross-border customs duty, VAT/GST, Section 301 & DDP margin\n\nSubscribe free or PRO ($4.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api"
+          }
+        }
+      ]
+    },
+    {
+      "name": "AI & Cloud Vendor Live Status & SLA Pulse API ($4.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/ai-cloud-vendor-live-status-sla-pulse",
+      "item": [
+        {
+          "name": "check_vendor_status",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "ai-cloud-vendor-live-status-sla-pulse.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://ai-cloud-vendor-live-status-sla-pulse.p.rapidapi.com/v1/status?vendors=openai%2Canthropic%2Cgithub%2Ccloudflare&sla=false",
+              "protocol": "https",
+              "host": [
+                "ai-cloud-vendor-live-status-sla-pulse",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "status"
+              ],
+              "query": [
+                {
+                  "key": "vendors",
+                  "value": "openai,anthropic,github,cloudflare"
+                },
+                {
+                  "key": "sla",
+                  "value": "false"
+                }
+              ]
+            },
+            "description": "Live status & incidents for 21 AI/Cloud vendors (OpenAI, Anthropic, Stripe, GitHub, Cloudflare)\n\nSubscribe free or PRO ($4.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/ai-cloud-vendor-live-status-sla-pulse"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Email Validator, Disposable & Live MX/SPF/DMARC API ($3.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/email-validator-disposable-live-mx-spf-dmarc",
+      "item": [
+        {
+          "name": "verify_email",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "email-validator-disposable-live-mx-spf-dmarc.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://email-validator-disposable-live-mx-spf-dmarc.p.rapidapi.com/v1/verify?email=hello%40github.com",
+              "protocol": "https",
+              "host": [
+                "email-validator-disposable-live-mx-spf-dmarc",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "verify"
+              ],
+              "query": [
+                {
+                  "key": "email",
+                  "value": "hello@github.com"
+                }
+              ]
+            },
+            "description": "Validate syntax, detect 120+ disposable domains & check live MX/SPF/DMARC DNS records\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/email-validator-disposable-live-mx-spf-dmarc"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Website Metadata, OpenGraph, Tech Stack & llms.txt API ($3.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/website-metadata-opengraph-tech-stack-llms-txt",
+      "item": [
+        {
+          "name": "extract_website_metadata",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "website-metadata-opengraph-tech-stack-llms-txt.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://website-metadata-opengraph-tech-stack-llms-txt.p.rapidapi.com/v1/extract?url=https%3A%2F%2Fgithub.com",
+              "protocol": "https",
+              "host": [
+                "website-metadata-opengraph-tech-stack-llms-txt",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "extract"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://github.com"
+                }
+              ]
+            },
+            "description": "Extract OpenGraph, JSON-LD, tech stack, social profiles & llms.txt\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/website-metadata-opengraph-tech-stack-llms-txt"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Live ECB Currency Converter, IBAN & Tax ID Validator API ($3.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/live-ecb-currency-converter-iban-tax-id-validator",
+      "item": [
+        {
+          "name": "convert_ecb_currency",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com/v1/convert?from=USD&to=JPY&amount=100",
+              "protocol": "https",
+              "host": [
+                "live-ecb-currency-converter-iban-tax-id-validator",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "convert"
+              ],
+              "query": [
+                {
+                  "key": "from",
+                  "value": "USD"
+                },
+                {
+                  "key": "to",
+                  "value": "JPY"
+                },
+                {
+                  "key": "amount",
+                  "value": "100"
+                }
+              ]
+            },
+            "description": "Live & historical European Central Bank FX conversion\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/live-ecb-currency-converter-iban-tax-id-validator"
+          }
+        },
+        {
+          "name": "validate_iban",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com/v1/iban?iban=DE89370400440532013000",
+              "protocol": "https",
+              "host": [
+                "live-ecb-currency-converter-iban-tax-id-validator",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "iban"
+              ],
+              "query": [
+                {
+                  "key": "iban",
+                  "value": "DE89370400440532013000"
+                }
+              ]
+            },
+            "description": "Validate ISO 13616 IBAN MOD-97 checksum across 70+ countries\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/live-ecb-currency-converter-iban-tax-id-validator"
+          }
+        },
+        {
+          "name": "validate_tax_id",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://live-ecb-currency-converter-iban-tax-id-validator.p.rapidapi.com/v1/tax-id?id=T1234567890123&type=JP_INVOICE",
+              "protocol": "https",
+              "host": [
+                "live-ecb-currency-converter-iban-tax-id-validator",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "tax-id"
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "T1234567890123"
+                },
+                {
+                  "key": "type",
+                  "value": "JP_INVOICE"
+                }
+              ]
+            },
+            "description": "Validate EU VAT, UK, JP T-Number & US tax IDs\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/live-ecb-currency-converter-iban-tax-id-validator"
+          }
+        }
+      ]
+    },
+    {
+      "name": "URL to Clean Markdown & AI Article Extractor API ($2.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/url-to-clean-markdown-ai-article-extractor-api",
+      "item": [
+        {
+          "name": "url_to_markdown",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "url-to-clean-markdown-ai-article-extractor-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://url-to-clean-markdown-ai-article-extractor-api.p.rapidapi.com/v1/extract?url=https%3A%2F%2Fexample.com&maxChars=20000",
+              "protocol": "https",
+              "host": [
+                "url-to-clean-markdown-ai-article-extractor-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "extract"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://example.com"
+                },
+                {
+                  "key": "maxChars",
+                  "value": "20000"
+                }
+              ]
+            },
+            "description": "Convert any web page into clean token-counted Markdown for LLM RAG\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/url-to-clean-markdown-ai-article-extractor-api"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Domain WHOIS/RDAP, Live DNS & Email Security Audit API ($2.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/domain-whois-rdap-live-dns-email-security-audit",
+      "item": [
+        {
+          "name": "lookup_domain_rdap",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "domain-whois-rdap-live-dns-email-security-audit.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://domain-whois-rdap-live-dns-email-security-audit.p.rapidapi.com/v1/lookup?domain=github.com",
+              "protocol": "https",
+              "host": [
+                "domain-whois-rdap-live-dns-email-security-audit",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "lookup"
+              ],
+              "query": [
+                {
+                  "key": "domain",
+                  "value": "github.com"
+                }
+              ]
+            },
+            "description": "Live IANA RDAP WHOIS, registrar, domain age, expiry & DNS security grade\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/domain-whois-rdap-live-dns-email-security-audit"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Global Public Holidays & Business Days Calculator API ($2.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-public-holidays-business-days-calculator",
+      "item": [
+        {
+          "name": "get_public_holidays",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "global-public-holidays-business-days-calculator.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://global-public-holidays-business-days-calculator.p.rapidapi.com/v1/holidays?country=US&year=2026",
+              "protocol": "https",
+              "host": [
+                "global-public-holidays-business-days-calculator",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "holidays"
+              ],
+              "query": [
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "year",
+                  "value": "2026"
+                }
+              ]
+            },
+            "description": "Official national public holidays for 115+ countries\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-public-holidays-business-days-calculator"
+          }
+        },
+        {
+          "name": "add_business_days",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "global-public-holidays-business-days-calculator.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://global-public-holidays-business-days-calculator.p.rapidapi.com/v1/add-business-days?country=US&start=2026-12-23&days=5",
+              "protocol": "https",
+              "host": [
+                "global-public-holidays-business-days-calculator",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "add-business-days"
+              ],
+              "query": [
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "start",
+                  "value": "2026-12-23"
+                },
+                {
+                  "key": "days",
+                  "value": "5"
+                }
+              ]
+            },
+            "description": "Add N business days skipping weekends and official national holidays\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-public-holidays-business-days-calculator"
+          }
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO Audit, Sitemap & AI Bot Checker API ($3.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/on-page-seo-audit-sitemap-xml-parser-ai-bot-checker",
+      "item": [
+        {
+          "name": "audit_onpage_seo",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "on-page-seo-audit-sitemap-xml-parser-ai-bot-checker.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://on-page-seo-audit-sitemap-xml-parser-ai-bot-checker.p.rapidapi.com/v1/audit?url=https%3A%2F%2Fexample.com",
+              "protocol": "https",
+              "host": [
+                "on-page-seo-audit-sitemap-xml-parser-ai-bot-checker",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "audit"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://example.com"
+                }
+              ]
+            },
+            "description": "0-100 on-page SEO audit, headers, sitemap & GPTBot/ClaudeBot policy check\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/on-page-seo-audit-sitemap-xml-parser-ai-bot-checker"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Open-Source Package CVE Vulnerability & License Audit API ($3.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/open-source-package-cve-vulnerability-license-eol",
+      "item": [
+        {
+          "name": "audit_package_cve",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "open-source-package-cve-vulnerability-license-eol.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://open-source-package-cve-vulnerability-license-eol.p.rapidapi.com/v1/audit?ecosystem=npm&name=lodash&version=4.17.20",
+              "protocol": "https",
+              "host": [
+                "open-source-package-cve-vulnerability-license-eol",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "audit"
+              ],
+              "query": [
+                {
+                  "key": "ecosystem",
+                  "value": "npm"
+                },
+                {
+                  "key": "name",
+                  "value": "lodash"
+                },
+                {
+                  "key": "version",
+                  "value": "4.17.20"
+                }
+              ]
+            },
+            "description": "Google OSV CVE vulnerability & SPDX license audit for npm/PyPI/Cargo/Go/Maven\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/open-source-package-cve-vulnerability-license-eol"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Live IP Geolocation, ASN, Abuse & AI Bot User-Agent API ($2.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/live-ip-geolocation-asn-abuse-ai-bot-user-agent",
+      "item": [
+        {
+          "name": "lookup_ip_asn",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "live-ip-geolocation-asn-abuse-ai-bot-user-agent.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://live-ip-geolocation-asn-abuse-ai-bot-user-agent.p.rapidapi.com/v1/ip?ip=1.1.1.1",
+              "protocol": "https",
+              "host": [
+                "live-ip-geolocation-asn-abuse-ai-bot-user-agent",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "ip"
+              ],
+              "query": [
+                {
+                  "key": "ip",
+                  "value": "1.1.1.1"
+                }
+              ]
+            },
+            "description": "RIPE NCC IP geolocation, ASN, cloud/datacenter flag & abuse contacts\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/live-ip-geolocation-asn-abuse-ai-bot-user-agent"
+          }
+        }
+      ]
+    },
+    {
+      "name": "US SEC EDGAR Company Filings, CIK & XBRL Financials API ($4.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/us-sec-edgar-company-filings-cik-xbrl-financials",
+      "item": [
+        {
+          "name": "get_sec_financials",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "us-sec-edgar-company-filings-cik-xbrl-financials.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://us-sec-edgar-company-filings-cik-xbrl-financials.p.rapidapi.com/v1/financials?ticker=AAPL",
+              "protocol": "https",
+              "host": [
+                "us-sec-edgar-company-filings-cik-xbrl-financials",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "financials"
+              ],
+              "query": [
+                {
+                  "key": "ticker",
+                  "value": "AAPL"
+                }
+              ]
+            },
+            "description": "Official US SEC EDGAR XBRL Revenue, Net Income, EPS, Assets & Cash\n\nSubscribe free or PRO ($4.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/us-sec-edgar-company-filings-cik-xbrl-financials"
+          }
+        },
+        {
+          "name": "get_sec_filings",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "us-sec-edgar-company-filings-cik-xbrl-financials.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://us-sec-edgar-company-filings-cik-xbrl-financials.p.rapidapi.com/v1/company?ticker=NVDA&forms=10-K%2C10-Q%2C8-K&limit=10",
+              "protocol": "https",
+              "host": [
+                "us-sec-edgar-company-filings-cik-xbrl-financials",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "company"
+              ],
+              "query": [
+                {
+                  "key": "ticker",
+                  "value": "NVDA"
+                },
+                {
+                  "key": "forms",
+                  "value": "10-K,10-Q,8-K"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                }
+              ]
+            },
+            "description": "Recent SEC EDGAR 10-K, 10-Q & 8-K filings by ticker\n\nSubscribe free or PRO ($4.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/us-sec-edgar-company-filings-cik-xbrl-financials"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Real-Time Crypto Ticker, Arbitrage Spread & OHLC API ($3.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/real-time-crypto-ticker-arbitrage-spread-ohlc",
+      "item": [
+        {
+          "name": "get_crypto_arbitrage",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "real-time-crypto-ticker-arbitrage-spread-ohlc.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://real-time-crypto-ticker-arbitrage-spread-ohlc.p.rapidapi.com/v1/ticker?symbol=BTC&quote=USD",
+              "protocol": "https",
+              "host": [
+                "real-time-crypto-ticker-arbitrage-spread-ohlc",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "ticker"
+              ],
+              "query": [
+                {
+                  "key": "symbol",
+                  "value": "BTC"
+                },
+                {
+                  "key": "quote",
+                  "value": "USD"
+                }
+              ]
+            },
+            "description": "Multi-exchange spot prices (Kraken/Coinbase/Bitstamp) & gross arbitrage spread\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/real-time-crypto-ticker-arbitrage-spread-ohlc"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Global Remote Tech Jobs Aggregator & Search API ($3.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-remote-tech-jobs-aggregator-search-api",
+      "item": [
+        {
+          "name": "search_remote_jobs",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "global-remote-tech-jobs-aggregator-search-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://global-remote-tech-jobs-aggregator-search-api.p.rapidapi.com/v1/search?q=engineer&limit=10",
+              "protocol": "https",
+              "host": [
+                "global-remote-tech-jobs-aggregator-search-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "q",
+                  "value": "engineer"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                }
+              ]
+            },
+            "description": "Live deduplicated remote engineering/AI/DevOps jobs from Remotive & Jobicy\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-remote-tech-jobs-aggregator-search-api"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Global Weather, AQI, USGS Earthquakes & NASA Hazards API ($2.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-weather-forecast-air-quality-aqi-uv-index",
+      "item": [
+        {
+          "name": "get_weather_aqi",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com/v1/forecast?city=Tokyo&days=5",
+              "protocol": "https",
+              "host": [
+                "global-weather-forecast-air-quality-aqi-uv-index",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "forecast"
+              ],
+              "query": [
+                {
+                  "key": "city",
+                  "value": "Tokyo"
+                },
+                {
+                  "key": "days",
+                  "value": "5"
+                }
+              ]
+            },
+            "description": "14-day city weather forecast, US/EU AQI, PM2.5 & UV index\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-weather-forecast-air-quality-aqi-uv-index"
+          }
+        },
+        {
+          "name": "get_usgs_earthquakes",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com/v1/earthquakes?minMagnitude=4.5&limit=15",
+              "protocol": "https",
+              "host": [
+                "global-weather-forecast-air-quality-aqi-uv-index",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "earthquakes"
+              ],
+              "query": [
+                {
+                  "key": "minMagnitude",
+                  "value": "4.5"
+                },
+                {
+                  "key": "limit",
+                  "value": "15"
+                }
+              ]
+            },
+            "description": "Live USGS global earthquake feed filtered by magnitude\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-weather-forecast-air-quality-aqi-uv-index"
+          }
+        },
+        {
+          "name": "get_nasa_hazards",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com/v1/hazards?limit=10",
+              "protocol": "https",
+              "host": [
+                "global-weather-forecast-air-quality-aqi-uv-index",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "hazards"
+              ],
+              "query": [
+                {
+                  "key": "limit",
+                  "value": "10"
+                }
+              ]
+            },
+            "description": "Live NASA EONET natural hazards (wildfires, storms, volcanoes)\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-weather-forecast-air-quality-aqi-uv-index"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Universal RSS, Atom & Podcast Feed to Clean JSON API ($2.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/universal-rss-atom-podcast-feed-to-clean-json-api",
+      "item": [
+        {
+          "name": "parse_rss_feed",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "universal-rss-atom-podcast-feed-to-clean-json-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://universal-rss-atom-podcast-feed-to-clean-json-api.p.rapidapi.com/v1/parse?url=https%3A%2F%2Fhnrss.org%2Ffrontpage&limit=10",
+              "protocol": "https",
+              "host": [
+                "universal-rss-atom-podcast-feed-to-clean-json-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "parse"
+              ],
+              "query": [
+                {
+                  "key": "url",
+                  "value": "https://hnrss.org/frontpage"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                }
+              ]
+            },
+            "description": "Parse RSS 2.0, Atom & Podcast XML into clean JSON\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/universal-rss-atom-podcast-feed-to-clean-json-api"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Global Postal/ZIP Code, City Geocoding & Distance API ($2.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-postal-zip-code-city-geocoding-distance-api",
+      "item": [
+        {
+          "name": "lookup_postal_code",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "global-postal-zip-code-city-geocoding-distance-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://global-postal-zip-code-city-geocoding-distance-api.p.rapidapi.com/v1/postal?country=US&code=10001",
+              "protocol": "https",
+              "host": [
+                "global-postal-zip-code-city-geocoding-distance-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "postal"
+              ],
+              "query": [
+                {
+                  "key": "country",
+                  "value": "US"
+                },
+                {
+                  "key": "code",
+                  "value": "10001"
+                }
+              ]
+            },
+            "description": "Lookup city, state & coordinates across 60+ countries by postal/ZIP code\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-postal-zip-code-city-geocoding-distance-api"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Global Barcode/UPC Nutrition & US OpenFDA Recalls API ($3.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-barcode-upc-ean-product-nutrition-lookup-api",
+      "item": [
+        {
+          "name": "lookup_barcode",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com/v1/lookup?code=3017620422003",
+              "protocol": "https",
+              "host": [
+                "global-barcode-upc-ean-product-nutrition-lookup-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "lookup"
+              ],
+              "query": [
+                {
+                  "key": "code",
+                  "value": "3017620422003"
+                }
+              ]
+            },
+            "description": "Validate EAN/UPC barcode & lookup product nutrition, allergens & Nutri-Score\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-barcode-upc-ean-product-nutrition-lookup-api"
+          }
+        },
+        {
+          "name": "search_fda_recalls",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com/v1/fda-recalls?type=food&limit=10",
+              "protocol": "https",
+              "host": [
+                "global-barcode-upc-ean-product-nutrition-lookup-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "fda-recalls"
+              ],
+              "query": [
+                {
+                  "key": "type",
+                  "value": "food"
+                },
+                {
+                  "key": "limit",
+                  "value": "10"
+                }
+              ]
+            },
+            "description": "Live US OpenFDA food & drug safety recalls\n\nSubscribe free or PRO ($3.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/global-barcode-upc-ean-product-nutrition-lookup-api"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Academic Papers, DOI Citations, arXiv & Open Library ISBN API ($2.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/academic-papers-doi-citations-arxiv-search-api",
+      "item": [
+        {
+          "name": "lookup_doi",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com/v1/doi?doi=10.1038%2Fnature12373",
+              "protocol": "https",
+              "host": [
+                "academic-papers-doi-citations-arxiv-search-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "doi"
+              ],
+              "query": [
+                {
+                  "key": "doi",
+                  "value": "10.1038/nature12373"
+                }
+              ]
+            },
+            "description": "CrossRef DOI scholarly metadata, citations & APA formatting\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/academic-papers-doi-citations-arxiv-search-api"
+          }
+        },
+        {
+          "name": "lookup_isbn",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com/v1/isbn?isbn=9780140328721",
+              "protocol": "https",
+              "host": [
+                "academic-papers-doi-citations-arxiv-search-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "isbn"
+              ],
+              "query": [
+                {
+                  "key": "isbn",
+                  "value": "9780140328721"
+                }
+              ]
+            },
+            "description": "Open Library ISBN book metadata, authors & cover lookup\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/academic-papers-doi-citations-arxiv-search-api"
+          }
+        }
+      ]
+    },
+    {
+      "name": "LLM PII Redactor, Secret Scanner, E.164 Phone & VAT API ($2.99/mo)",
+      "description": "RapidAPI Subscribe: https://rapidapi.com/JackyLiu-boRo32sc0/api/llm-pii-redactor-secret-scanner-nlp-readability-api",
+      "item": [
+        {
+          "name": "redact_pii_secrets",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com/v1/redact?text=Contact+alice%40acme.com+with+key+sk-test1234567890abcdef",
+              "protocol": "https",
+              "host": [
+                "llm-pii-redactor-secret-scanner-nlp-readability-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "redact"
+              ],
+              "query": [
+                {
+                  "key": "text",
+                  "value": "Contact alice@acme.com with key sk-test1234567890abcdef"
+                }
+              ]
+            },
+            "description": "Redact emails, phones, SSNs, credit cards & API secrets before LLM prompts\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/llm-pii-redactor-secret-scanner-nlp-readability-api"
+          }
+        },
+        {
+          "name": "validate_phone_e164",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com/v1/phone?number=%2B442079460958",
+              "protocol": "https",
+              "host": [
+                "llm-pii-redactor-secret-scanner-nlp-readability-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "phone"
+              ],
+              "query": [
+                {
+                  "key": "number",
+                  "value": "+442079460958"
+                }
+              ]
+            },
+            "description": "Parse & validate E.164 international phone numbers across 49 countries\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/llm-pii-redactor-secret-scanner-nlp-readability-api"
+          }
+        },
+        {
+          "name": "calculate_global_vat",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "x-rapidapi-host",
+                "value": "llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com",
+                "type": "text"
+              },
+              {
+                "key": "x-rapidapi-key",
+                "value": "{{RAPIDAPI_KEY}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "https://llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com/v1/vat?country=DE&amount=100",
+              "protocol": "https",
+              "host": [
+                "llm-pii-redactor-secret-scanner-nlp-readability-api",
+                "p",
+                "rapidapi",
+                "com"
+              ],
+              "path": [
+                "v1",
+                "vat"
+              ],
+              "query": [
+                {
+                  "key": "country",
+                  "value": "DE"
+                },
+                {
+                  "key": "amount",
+                  "value": "100"
+                }
+              ]
+            },
+            "description": "Calculate 2026-2027 standard & reduced VAT/GST rates by ISO country code\n\nSubscribe free or PRO ($2.99/mo): https://rapidapi.com/JackyLiu-boRo32sc0/api/llm-pii-redactor-secret-scanner-nlp-readability-api"
+          }
+        }
+      ]
+    }
+  ]
+}
